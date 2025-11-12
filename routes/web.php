@@ -20,6 +20,6 @@ require __DIR__.'/settings.php';
 
 
 Route::resource('productos', ProductoController::class);
-Route::resource('personas', PersonaController::class);
+Route::resource('personas', PersonaController::class);//comentarios de prueba
 
 
